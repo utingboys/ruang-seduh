@@ -1,0 +1,583 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>RUANG SEDUH — Roastery Kopi Specialty Nusantara</title>
+  <meta
+    name="description"
+    content="Ruang Seduh adalah roastery kopi specialty lokal yang menyangrai biji kopi terbaik Nusantara secara segar sesuai pesanan. Temukan Aceh Gayo Wine, Toraja Sapan, Flores Bajawa, Kintamani Bali, Ciwidey Honey, dan Mandheling."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Sticky Navbar -->
+  <header class="navbar" id="navbar">
+    <div class="container navbar__inner">
+      <a href="#hero" class="brand" aria-label="Beranda Ruang Seduh">
+        <span class="brand__mark" aria-hidden="true">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+            <path d="M12 3C7.03 3 3 7.03 3 12C3 16.97 7.03 21 12 21C16.97 21 21 16.97 21 12C21 7.03 16.97 3 12 3Z" stroke="currentColor" stroke-width="1.5"/>
+            <path d="M12 5.2C10.1 8.1 13.9 11.4 12 18.8" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+          </svg>
+        </span>
+        <span class="brand__text">
+          <span class="brand__name">RUANG SEDUH</span>
+          <span class="brand__sub">Specialty Coffee Roastery</span>
+        </span>
+      </a>
+
+      <nav class="nav" aria-label="Navigasi Utama">
+        <ul class="nav__list" id="nav-menu">
+          <li><a href="#katalog" class="nav__link">Katalog Kopi</a></li>
+          <li><a href="#tentang-kami" class="nav__link">Tentang Kami</a></li>
+          <li><a href="#panduan-seduh" class="nav__link">Panduan Seduh</a></li>
+        </ul>
+      </nav>
+
+      <div class="navbar__actions">
+        <button
+          type="button"
+          class="cart-trigger"
+          id="cart-toggle"
+          aria-label="Buka keranjang belanja"
+          aria-controls="cart-drawer"
+          aria-expanded="false"
+        >
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M6 7H18L19.2 19.2C19.31 20.31 18.44 21.25 17.33 21.25H6.67C5.56 21.25 4.69 20.31 4.8 19.2L6 7Z" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round"/>
+            <path d="M9 7V5.75C9 4.09 10.34 2.75 12 2.75C13.66 2.75 15 4.09 15 5.75V7" stroke="currentColor" stroke-width="1.65" stroke-linecap="round"/>
+          </svg>
+          <span class="cart-trigger__label">Keranjang</span>
+          <span class="cart-badge" id="cart-badge" aria-live="polite">0</span>
+        </button>
+
+        <button
+          type="button"
+          class="mobile-menu-btn"
+          id="mobile-menu-btn"
+          aria-label="Buka menu navigasi"
+          aria-expanded="false"
+          aria-controls="mobile-nav"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div class="mobile-nav" id="mobile-nav" hidden>
+      <a href="#katalog" class="mobile-nav__link">Katalog Kopi</a>
+      <a href="#tentang-kami" class="mobile-nav__link">Tentang Kami</a>
+      <a href="#panduan-seduh" class="mobile-nav__link">Panduan Seduh</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+      <div class="hero__media" aria-hidden="true">
+        <img
+          src="assets/hero-roastery.svg"
+          alt="Biji kopi sangrai segar dan proses seduh pour over di Ruang Seduh"
+          class="hero__image"
+        />
+        <div class="hero__overlay"></div>
+      </div>
+
+      <div class="container hero__content">
+        <div class="hero__inner">
+          <span class="hero__eyebrow">Disangrai Segar Setiap Pekan · Small-Batch Nusantara</span>
+          <h1 class="hero__title">
+            Kehangatan Aroma Kopi Segar, Disangrai Khusus untuk Momen Seduh Anda
+          </h1>
+          <p class="hero__subtitle">
+            Setiap gram biji kopi specialty Ruang Seduh dipilih langsung dari dataran tinggi terbaik Indonesia dan disangrai tepat saat dipesan—menghadirkan rasa otentik, bersih, dan penuh karakter di setiap cangkir.
+          </p>
+          <div class="hero__cta-group">
+            <a href="#katalog" class="btn btn--primary btn--lg">
+              Jelajahi Koleksi Kopi
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="M5 12H19M19 12L13 6M19 12L13 18" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </a>
+            <a href="#panduan-seduh" class="btn btn--ghost-light btn--lg">Lihat Panduan Seduh</a>
+          </div>
+
+          <div class="hero__meta">
+            <div class="hero__stat">
+              <strong>6+ Asal Nusantara</strong>
+              <span>Aceh hingga Flores</span>
+            </div>
+            <div class="hero__divider" aria-hidden="true"></div>
+            <div class="hero__stat">
+              <strong>Roast-to-Order</strong>
+              <span>Maks. 48 jam pasca sangrai</span>
+            </div>
+            <div class="hero__divider" aria-hidden="true"></div>
+            <div class="hero__stat">
+              <strong>100% Specialty Grade</strong>
+              <span>Sortasi manual &amp; presisi</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section Keunggulan (Value Proposition) -->
+    <section class="value-props" aria-label="Keunggulan Ruang Seduh">
+      <div class="container">
+        <div class="value-props__grid">
+          <article class="value-card reveal">
+            <div class="value-card__icon" aria-hidden="true">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none">
+                <path d="M12 3V6M12 18V21M5.64 5.64L7.76 7.76M16.24 16.24L18.36 18.36M3 12H6M18 12H21M5.64 18.36L7.76 16.24M16.24 7.76L18.36 5.64" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/>
+                <circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="1.7"/>
+              </svg>
+            </div>
+            <div>
+              <h2 class="value-card__title">Freshly Roasted to Order</h2>
+              <p class="value-card__desc">
+                Kami tidak menimbun stok lama. Biji kopi disangrai dalam batch kecil agar minyak aromatik dan kompleksitas rasa sampai di cangkir Anda pada puncak kesegarannya.
+              </p>
+            </div>
+          </article>
+
+          <article class="value-card reveal">
+            <div class="value-card__icon" aria-hidden="true">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none">
+                <path d="M12 21C12 21 5 15.8 5 10C5 6.13 8.13 3 12 3C15.87 3 19 6.13 19 10C19 15.8 12 21 12 21Z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/>
+                <circle cx="12" cy="10" r="2.5" stroke="currentColor" stroke-width="1.7"/>
+              </svg>
+            </div>
+            <div>
+              <h2 class="value-card__title">100% Biji Kopi Petani Lokal</h2>
+              <p class="value-card__desc">
+                Bekerja sama langsung dengan petani dan koperasi kopi di Aceh, Sumatra, Jawa, Bali, Sulawesi, hingga Flores untuk kualitas panen yang adil dan berkelanjutan.
+              </p>
+            </div>
+          </article>
+
+          <article class="value-card reveal">
+            <div class="value-card__icon" aria-hidden="true">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none">
+                <path d="M4 7.5L12 3L20 7.5V16.5L12 21L4 16.5V7.5Z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/>
+                <path d="M12 12L20 7.5M12 12V21M12 12L4 7.5" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/>
+              </svg>
+            </div>
+            <div>
+              <h2 class="value-card__title">Pengiriman Aman dengan One-Way Valve</h2>
+              <p class="value-card__desc">
+                Setiap kemasan dilengkapi katup satu arah (one-way degassing valve) dan zip-lock kedap udara untuk menjaga aroma tetap terkunci hingga seduhan terakhir.
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Katalog Kopi & Filter -->
+    <section class="catalog section" id="katalog">
+      <div class="container">
+        <header class="section-header">
+          <span class="section-eyebrow">Koleksi Single Origin</span>
+          <h2 class="section-title">Katalog Biji Kopi Nusantara</h2>
+          <p class="section-subtitle">
+            Temukan profil rasa favorit Anda—mulai dari aroma buah yang cerah hingga cokelat pekat yang menenangkan. Pilih proses pasca-panen dan tingkat sangrai di bawah ini.
+          </p>
+        </header>
+
+        <!-- Filter Bar -->
+        <div class="filter-panel" aria-label="Filter katalog kopi">
+          <div class="filter-group">
+            <span class="filter-group__label">Proses Pasca-Panen</span>
+            <div class="filter-pills" role="group" aria-label="Filter berdasarkan proses">
+              <button type="button" class="filter-pill is-active" data-filter-type="process" data-filter-value="all">Semua</button>
+              <button type="button" class="filter-pill" data-filter-type="process" data-filter-value="Natural">Natural</button>
+              <button type="button" class="filter-pill" data-filter-type="process" data-filter-value="Washed">Washed</button>
+              <button type="button" class="filter-pill" data-filter-type="process" data-filter-value="Honey">Honey</button>
+            </div>
+          </div>
+
+          <div class="filter-group">
+            <span class="filter-group__label">Tingkat Sangrai</span>
+            <div class="filter-pills" role="group" aria-label="Filter berdasarkan tingkat sangrai">
+              <button type="button" class="filter-pill is-active" data-filter-type="roast" data-filter-value="all">Semua</button>
+              <button type="button" class="filter-pill" data-filter-type="roast" data-filter-value="Light">Light</button>
+              <button type="button" class="filter-pill" data-filter-type="roast" data-filter-value="Medium">Medium</button>
+              <button type="button" class="filter-pill" data-filter-type="roast" data-filter-value="Dark">Dark</button>
+            </div>
+          </div>
+
+          <div class="filter-status">
+            <span id="catalog-count">Menampilkan 6 biji kopi pilihan</span>
+            <button type="button" class="filter-reset" id="reset-filters" hidden>Reset Filter</button>
+          </div>
+        </div>
+
+        <!-- Product Grid -->
+        <div class="product-grid" id="product-grid" aria-live="polite"></div>
+
+        <!-- Empty Filter State -->
+        <div class="catalog-empty" id="catalog-empty" hidden>
+          <p class="catalog-empty__title">Belum ada kopi yang cocok dengan kombinasi filter ini.</p>
+          <p class="catalog-empty__desc">Coba pilih kombinasi proses atau tingkat sangrai lainnya untuk melihat koleksi Nusantara kami.</p>
+          <button type="button" class="btn btn--primary" id="empty-reset-btn">Tampilkan Semua Kopi</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Tentang Kami -->
+    <section class="about section section--warm" id="tentang-kami">
+      <div class="container about__grid">
+        <div class="about__story reveal">
+          <span class="section-eyebrow">Tentang Ruang Seduh</span>
+          <h2 class="section-title">Dari Kebun Pegunungan ke Cangkir Pagi Anda</h2>
+          <p>
+            Lahir dari kecintaan terhadap keragaman rasa kopi Indonesia, <strong>Ruang Seduh</strong> percaya bahwa setiap daerah memiliki cerita yang layak dinikmati tanpa tertutup rasa gosong yang berlebihan.
+          </p>
+          <p>
+            Roaster kami memetakan profil sangrai khusus untuk masing-masing varietas—menjaga kemanisan alami pada kopi <em>Honey</em>, kecerahan buah tropis pada kopi <em>Natural</em>, serta kebersihan rasa yang elegan pada proses <em>Washed</em>.
+          </p>
+          <div class="about__highlights">
+            <div class="about__highlight">
+              <span class="about__highlight-num">85+</span>
+              <span class="about__highlight-label">Skor Cupping Specialty</span>
+            </div>
+            <div class="about__highlight">
+              <span class="about__highlight-num">12+</span>
+              <span class="about__highlight-label">Mitra Kelompok Tani</span>
+            </div>
+            <div class="about__highlight">
+              <span class="about__highlight-num">100%</span>
+              <span class="about__highlight-label">Arabika Pilihan Nusantara</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="about__cards reveal">
+          <div class="roast-profile-card">
+            <span class="roast-dot roast-dot--light" aria-hidden="true"></span>
+            <div>
+              <h3>Light Roast</h3>
+              <p>Menonjolkan keasaman buah yang cerah, aroma bunga, dan karakter terroir asli—ideal untuk seduh manual V60 &amp; Kalita.</p>
+            </div>
+          </div>
+          <div class="roast-profile-card">
+            <span class="roast-dot roast-dot--medium" aria-hidden="true"></span>
+            <div>
+              <h3>Medium Roast</h3>
+              <p>Keseimbangan harmonis antara manis karamel, body yang lembut, dan notes buah matang—serbaguna untuk filter maupun espresso modern.</p>
+            </div>
+          </div>
+          <div class="roast-profile-card">
+            <span class="roast-dot roast-dot--dark" aria-hidden="true"></span>
+            <div>
+              <h3>Dark Roast</h3>
+              <p>Body tebal, rasa dark chocolate, kacang panggang, dan aftertaste panjang—cocok untuk espresso klasik, moka pot, maupun kopi susu.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Panduan Seduh -->
+    <section class="brew-guide section" id="panduan-seduh">
+      <div class="container">
+        <header class="section-header">
+          <span class="section-eyebrow">Panduan Seduh</span>
+          <h2 class="section-title">Maksimalkan Rasa di Setiap Metode</h2>
+          <p class="section-subtitle">
+            Gunakan panduan rasio, suhu air, dan tingkat gilingan berikut sebagai titik awal untuk mengeluarkan potensi terbaik dari biji kopi Ruang Seduh.
+          </p>
+        </header>
+
+        <div class="brew-grid">
+          <article class="brew-card reveal">
+            <div class="brew-card__badge">Pour Over · Clean &amp; Aromatic</div>
+            <h3 class="brew-card__title">V60 / Pour Over</h3>
+            <p class="brew-card__desc">Terbaik untuk menonjolkan nuansa floral, citrus, dan buah beri pada sangrai Light hingga Medium.</p>
+            <dl class="brew-specs">
+              <div><dt>Gilingan</dt><dd>Giling Sedang</dd></div>
+              <div><dt>Rasio</dt><dd>1 : 15 (15g / 225ml)</dd></div>
+              <div><dt>Suhu Air</dt><dd>90°C – 93°C</dd></div>
+              <div><dt>Waktu Seduh</dt><dd>2:30 – 3:00 menit</dd></div>
+            </dl>
+          </article>
+
+          <article class="brew-card reveal">
+            <div class="brew-card__badge">Pressure · Rich &amp; Velvety</div>
+            <h3 class="brew-card__title">Espresso / Moka Pot</h3>
+            <p class="brew-card__desc">Menghasilkan crema keemasan, body kental, dan manis cokelat yang nikmat diminum langsung atau dengan susu.</p>
+            <dl class="brew-specs">
+              <div><dt>Gilingan</dt><dd>Giling Halus</dd></div>
+              <div><dt>Rasio</dt><dd>1 : 2 (18g / 36g)</dd></div>
+              <div><dt>Suhu Air</dt><dd>92°C – 94°C</dd></div>
+              <div><dt>Waktu Ekstraksi</dt><dd>26 – 30 detik</dd></div>
+            </dl>
+          </article>
+
+          <article class="brew-card reveal">
+            <div class="brew-card__badge">Immersion · Bold &amp; Comforting</div>
+            <h3 class="brew-card__title">French Press / Cold Brew</h3>
+            <p class="brew-card__desc">Cara paling praktis menikmati tekstur penuh dan aroma rempah hangat tanpa peralatan rumit.</p>
+            <dl class="brew-specs">
+              <div><dt>Gilingan</dt><dd>Giling Kasar</dd></div>
+              <div><dt>Rasio</dt><dd>1 : 12 (20g / 240ml)</dd></div>
+              <div><dt>Suhu Air</dt><dd>94°C (atau dingin 12 jam)</dd></div>
+              <div><dt>Waktu Seduh</dt><dd>4:00 menit</dd></div>
+            </dl>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer__grid">
+      <div class="footer__brand">
+        <div class="brand brand--footer">
+          <span class="brand__mark" aria-hidden="true">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+              <path d="M12 3C7.03 3 3 7.03 3 12C3 16.97 7.03 21 12 21C16.97 21 21 16.97 21 12C21 7.03 16.97 3 12 3Z" stroke="currentColor" stroke-width="1.5"/>
+              <path d="M12 5.2C10.1 8.1 13.9 11.4 12 18.8" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+            </svg>
+          </span>
+          <span class="brand__text">
+            <span class="brand__name">RUANG SEDUH</span>
+            <span class="brand__sub">Specialty Coffee Roastery</span>
+          </span>
+        </div>
+        <p class="footer__desc">
+          Menghadirkan biji kopi specialty Nusantara yang disangrai penuh ketelitian, agar setiap seduhan di rumah terasa hangat dan istimewa.
+        </p>
+        <div class="footer__socials" aria-label="Media Sosial Ruang Seduh">
+          <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" aria-label="Instagram Ruang Seduh">Instagram</a>
+          <a href="https://tiktok.com" target="_blank" rel="noopener noreferrer" aria-label="TikTok Ruang Seduh">TikTok</a>
+          <a href="https://youtube.com" target="_blank" rel="noopener noreferrer" aria-label="YouTube Ruang Seduh">YouTube</a>
+        </div>
+      </div>
+
+      <div class="footer__col">
+        <h3 class="footer__heading">Alamat Roastery</h3>
+        <p>Dusun Munjul Kaler RT28/08<br />Desa Curug, Kec. Klari<br />Kab. Karawang, Jawa Barat</p>
+      </div>
+
+      <div class="footer__col">
+        <h3 class="footer__heading">Jam Operasional</h3>
+        <ul class="footer__list">
+          <li><span>Senin – Jumat</span><strong>08.00 – 18.00 WIB</strong></li>
+          <li><span>Sabtu</span><strong>09.00 – 17.00 WIB</strong></li>
+          <li><span>Minggu</span><strong>Tutup (Batch Persiapan)</strong></li>
+        </ul>
+      </div>
+
+      <div class="footer__col">
+        <h3 class="footer__heading">Hubungi Kami</h3>
+        <ul class="footer__list footer__list--stack">
+          <li><a href="https://wa.me/6285157575768" target="_blank" rel="noopener noreferrer">WhatsApp: 0851-5757-5768</a></li>
+          <li><a href="mailto:muhamadirpanp@gmail.com">Email: muhamadirpanp@gmail.com</a></li>
+          <li><span>Konsultasi B2B &amp; Kafe Tersedia</span></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="container footer__bottom">
+      <p>&copy; 2026 RUANG SEDUH Roastery. Seluruh hak cipta dilindungi.</p>
+      <p>Disangrai segar di Karawang, Indonesia.</p>
+    </div>
+  </footer>
+
+  <!-- Modal Pilihan Variasi Produk -->
+  <div class="modal-backdrop" id="product-modal-backdrop" hidden>
+    <div
+      class="modal"
+      id="product-modal"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="modal-product-title"
+    >
+      <button type="button" class="modal__close" id="modal-close-btn" aria-label="Tutup pilihan produk">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+          <path d="M6 6L18 18M18 6L6 18" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+        </svg>
+      </button>
+
+      <div class="modal__body">
+        <div class="modal__media">
+          <img id="modal-product-img" src="" alt="" />
+          <div class="modal__badges" id="modal-product-badges"></div>
+        </div>
+
+        <div class="modal__details">
+          <span class="modal__origin" id="modal-product-origin"></span>
+          <h2 class="modal__title" id="modal-product-title"></h2>
+          <p class="modal__desc" id="modal-product-desc"></p>
+          <div class="modal__notes" id="modal-product-notes"></div>
+
+          <form id="product-variant-form" class="variant-form">
+            <fieldset class="variant-fieldset">
+              <legend>Pilih Berat Kemasan</legend>
+              <div class="weight-options" id="weight-options"></div>
+            </fieldset>
+
+            <fieldset class="variant-fieldset">
+              <legend>Pilih Tingkat Gilingan (Grind Size)</legend>
+              <div class="grind-options" id="grind-options"></div>
+            </fieldset>
+
+            <div class="modal__footer">
+              <div class="modal__qty-price">
+                <div class="qty-stepper" aria-label="Jumlah produk">
+                  <button type="button" class="qty-stepper__btn" id="modal-qty-minus" aria-label="Kurangi jumlah">−</button>
+                  <span class="qty-stepper__value" id="modal-qty-value">1</span>
+                  <button type="button" class="qty-stepper__btn" id="modal-qty-plus" aria-label="Tambah jumlah">+</button>
+                </div>
+                <div class="modal__price-box">
+                  <span class="modal__price-label">Total Harga</span>
+                  <strong class="modal__price-value" id="modal-total-price">Rp 0</strong>
+                </div>
+              </div>
+
+              <button type="submit" class="btn btn--primary btn--full btn--lg" id="add-to-cart-btn">
+                Tambah ke Keranjang
+              </button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Slide-over Keranjang Belanja Drawer -->
+  <div class="drawer-backdrop" id="cart-drawer-backdrop" hidden></div>
+  <aside
+    class="cart-drawer"
+    id="cart-drawer"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="cart-drawer-title"
+    aria-hidden="true"
+  >
+    <div class="cart-drawer__header">
+      <div>
+        <h2 class="cart-drawer__title" id="cart-drawer-title">Keranjang Belanja</h2>
+        <p class="cart-drawer__subtitle" id="cart-drawer-count">0 item dipilih</p>
+      </div>
+      <button type="button" class="modal__close" id="cart-close-btn" aria-label="Tutup keranjang">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+          <path d="M6 6L18 18M18 6L6 18" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+        </svg>
+      </button>
+    </div>
+
+    <div class="cart-drawer__body">
+      <!-- Empty Cart -->
+      <div class="cart-empty" id="cart-empty">
+        <div class="cart-empty__icon" aria-hidden="true">
+          <svg width="36" height="36" viewBox="0 0 24 24" fill="none">
+            <path d="M6 7H18L19.2 19.2C19.31 20.31 18.44 21.25 17.33 21.25H6.67C5.56 21.25 4.69 20.31 4.8 19.2L6 7Z" stroke="currentColor" stroke-width="1.4"/>
+            <path d="M9 7V5.75C9 4.09 10.34 2.75 12 2.75C13.66 2.75 15 4.09 15 5.75V7" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/>
+          </svg>
+        </div>
+        <h3>Keranjang Anda masih kosong</h3>
+        <p>Pilih biji kopi specialty Nusantara favorit Anda untuk mulai meracik pesanan.</p>
+        <button type="button" class="btn btn--primary" id="cart-browse-btn">Pilih Biji Kopi</button>
+      </div>
+
+      <!-- Cart Items List -->
+      <ul class="cart-items" id="cart-items"></ul>
+
+      <!-- Checkout Form -->
+      <form class="checkout-form" id="checkout-form" novalidate hidden>
+        <div class="checkout-summary">
+          <div class="checkout-summary__row">
+            <span>Subtotal Kopi</span>
+            <span id="cart-subtotal">Rp 0</span>
+          </div>
+          <div class="checkout-summary__row checkout-summary__row--note">
+            <span>Kemasan One-Way Valve</span>
+            <span>Termasuk</span>
+          </div>
+          <div class="checkout-summary__total">
+            <span>Total Pembayaran</span>
+            <strong id="cart-total">Rp 0</strong>
+          </div>
+        </div>
+
+        <h3 class="checkout-form__heading">Detail Pemesan</h3>
+
+        <div class="form-field">
+          <label for="customer-name">Nama Pemesan <span aria-hidden="true">*</span></label>
+          <input
+            type="text"
+            id="customer-name"
+            name="customerName"
+            placeholder="Contoh: Nadia Pratama"
+            required
+          />
+        </div>
+
+        <div class="form-field">
+          <label for="customer-address">Alamat Lengkap <span aria-hidden="true">*</span></label>
+          <textarea
+            id="customer-address"
+            name="customerAddress"
+            rows="3"
+            placeholder="Jalan, nomor rumah, kelurahan, kecamatan, kota &amp; kode pos"
+            required
+          ></textarea>
+        </div>
+
+        <div class="form-field">
+          <label for="customer-notes">Catatan (Opsional)</label>
+          <input
+            type="text"
+            id="customer-notes"
+            name="customerNotes"
+            placeholder="Misal: kirim sore hari / minta kartu ucapan"
+          />
+        </div>
+
+        <p class="form-error" id="checkout-error" role="alert" hidden></p>
+
+        <button type="submit" class="btn btn--whatsapp btn--full btn--lg" id="whatsapp-checkout-btn">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M20.5 11.8C20.5 16.5 16.7 20.3 12 20.3C10.5 20.3 9.1 19.9 7.8 19.2L3.5 20.5L4.8 16.4C4 15.1 3.5 13.5 3.5 11.8C3.5 7.1 7.3 3.3 12 3.3C16.7 3.3 20.5 7.1 20.5 11.8Z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/>
+            <path d="M9.4 9.1C9.2 8.7 9 8.7 8.8 8.7H8.3C8.1 8.7 7.8 8.8 7.6 9.1C7.3 9.4 6.7 10 6.7 11.2C6.7 12.4 7.6 13.6 7.7 13.7C7.8 13.9 9.4 16.4 12 17.4C14.1 18.2 14.5 18.1 15 18C15.5 17.9 16.5 17.3 16.7 16.7C16.9 16.1 16.9 15.6 16.8 15.5C16.7 15.4 16.5 15.3 16.2 15.1C15.9 14.9 14.7 14.4 14.5 14.3C14.3 14.2 14.1 14.2 13.9 14.5C13.7 14.8 13.2 15.4 13.1 15.5C12.9 15.7 12.8 15.7 12.5 15.5C12.2 15.4 11.2 15 10 13.9C9.1 13.1 8.5 12.1 8.3 11.8C8.2 11.5 8.3 11.4 8.5 11.2C8.7 11 8.8 10.8 9 10.6C9.1 10.4 9.2 10.3 9.3 10.1C9.4 9.9 9.3 9.7 9.3 9.5L9.4 9.1Z" fill="currentColor"/>
+          </svg>
+          Pesan via WhatsApp
+        </button>
+
+        <div class="whatsapp-preview" id="whatsapp-preview" hidden>
+          <div class="whatsapp-preview__head">
+            <span>Format Pesan Siap Dikirim</span>
+            <button type="button" id="copy-wa-msg" class="whatsapp-preview__copy">Salin Pesan</button>
+          </div>
+          <pre id="whatsapp-preview-text"></pre>
+          <a id="whatsapp-direct-link" href="#" target="_blank" rel="noopener noreferrer" class="whatsapp-preview__link">
+            Buka WhatsApp Sekarang &rarr;
+          </a>
+        </div>
+      </form>
+    </div>
+  </aside>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden>
+    <span class="toast__dot" aria-hidden="true"></span>
+    <span class="toast__text" id="toast-text"></span>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

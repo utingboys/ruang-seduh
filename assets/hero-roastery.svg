@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" fill="none">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1600" y2="900" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1E140E"/>
+      <stop offset="55%" stop-color="#2C1E16"/>
+      <stop offset="100%" stop-color="#4A2F21"/>
+    </linearGradient>
+    <radialGradient id="sunGlow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(1150 280) rotate(135) scale(680 480)">
+      <stop offset="0%" stop-color="#E69A7B" stop-opacity="0.42"/>
+      <stop offset="55%" stop-color="#C86D51" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#2C1E16" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="carafeGlass" x1="1080" y1="440" x2="1300" y2="740" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F8F5F0" stop-opacity="0.34"/>
+      <stop offset="100%" stop-color="#F8F5F0" stop-opacity="0.08"/>
+    </linearGradient>
+    <linearGradient id="coffeeLiquid" x1="1100" y1="560" x2="1280" y2="730" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#8A472A"/>
+      <stop offset="100%" stop-color="#23140C"/>
+    </linearGradient>
+    <linearGradient id="dripperGrad" x1="1090" y1="260" x2="1280" y2="450" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F8F5F0"/>
+      <stop offset="100%" stop-color="#DFD2C3"/>
+    </linearGradient>
+    <linearGradient id="tableGrad" x1="0" y1="710" x2="1600" y2="900" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#3A261B"/>
+      <stop offset="100%" stop-color="#1A100B"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1600" height="900" fill="url(#bgGrad)"/>
+  <rect width="1600" height="900" fill="url(#sunGlow)"/>
+
+  <circle cx="1180" cy="460" r="320" stroke="#F8F5F0" stroke-opacity="0.07" stroke-width="1.5"/>
+  <circle cx="1180" cy="460" r="240" stroke="#C86D51" stroke-opacity="0.18" stroke-width="1.5"/>
+
+  <path d="M0 710 H1600 V900 H0 Z" fill="url(#tableGrad)"/>
+  <line x1="0" y1="710" x2="1600" y2="710" stroke="#C86D51" stroke-opacity="0.28" stroke-width="2"/>
+
+  <path d="M1480 205 C1400 185, 1345 235, 1315 268" stroke="#D9C5B2" stroke-width="18" stroke-linecap="round" stroke-opacity="0.65"/>
+  <path d="M1312 270 C1288 310, 1250 320, 1192 332" stroke="#F8F5F0" stroke-width="4" stroke-linecap="round" stroke-opacity="0.72"/>
+
+  <path d="M1155 245 C1135 205, 1175 165, 1150 120" stroke="#F8F5F0" stroke-opacity="0.26" stroke-width="3" stroke-linecap="round"/>
+  <path d="M1195 235 C1218 190, 1185 150, 1208 100" stroke="#F8F5F0" stroke-opacity="0.22" stroke-width="3" stroke-linecap="round"/>
+  <path d="M1230 250 C1248 215, 1222 180, 1240 140" stroke="#F4C3B2" stroke-opacity="0.22" stroke-width="2.5" stroke-linecap="round"/>
+
+  <ellipse cx="1185" cy="738" rx="145" ry="22" fill="#0F0906" fill-opacity="0.55"/>
+
+  <path d="M1115 450 H1255 L1298 670 C1305 708, 1278 732, 1242 732 H1128 C1092 732, 1065 708, 1072 670 Z" fill="url(#carafeGlass)" stroke="#F8F5F0" stroke-opacity="0.45" stroke-width="2.5"/>
+  <path d="M1268 485 C1342 485, 1345 645, 1286 655" stroke="#F8F5F0" stroke-opacity="0.42" stroke-width="12" stroke-linecap="round"/>
+  <path d="M1090 582 C1135 568, 1235 595, 1280 582 L1296 670 C1302 706, 1276 728, 1242 728 H1128 C1094 728, 1068 706, 1074 670 Z" fill="url(#coffeeLiquid)"/>
+  <circle cx="1185" cy="496" r="4.5" fill="#C86D51"/>
+  <circle cx="1185" cy="532" r="3.5" fill="#C86D51" fill-opacity="0.85"/>
+
+  <path d="M1062 285 H1308 L1234 445 H1136 Z" fill="url(#dripperGrad)"/>
+  <ellipse cx="1185" cy="285" rx="123" ry="18" fill="#EDE4D8"/>
+  <ellipse cx="1185" cy="287" rx="108" ry="13" fill="#5A331F"/>
+  <rect x="1115" y="440" width="140" height="14" rx="7" fill="#C86D51"/>
+
+  <g transform="translate(860 725) rotate(-18)">
+    <ellipse cx="0" cy="0" rx="22" ry="15" fill="#3B2316" stroke="#1E110A" stroke-width="2"/>
+    <path d="M-16 0 C-5 -5, 5 5, 16 0" stroke="#1A0E08" stroke-width="2.5" stroke-linecap="round"/>
+  </g>
+  <g transform="translate(925 748) rotate(24)">
+    <ellipse cx="0" cy="0" rx="20" ry="14" fill="#4A2D1D" stroke="#1E110A" stroke-width="2"/>
+    <path d="M-14 0 C-4 5, 4 -5, 14 0" stroke="#1A0E08" stroke-width="2.2" stroke-linecap="round"/>
+  </g>
+  <g transform="translate(995 720) rotate(8)">
+    <ellipse cx="0" cy="0" rx="23" ry="15" fill="#2E1B11" stroke="#170C07" stroke-width="2"/>
+    <path d="M-17 0 C-5 -5, 5 5, 17 0" stroke="#120905" stroke-width="2.5" stroke-linecap="round"/>
+  </g>
+  <g transform="translate(1375 742) rotate(-28)">
+    <ellipse cx="0" cy="0" rx="21" ry="14" fill="#4E2F1E" stroke="#1E110A" stroke-width="2"/>
+    <path d="M-15 0 C-4 -4, 4 4, 15 0" stroke="#1A0E08" stroke-width="2.2" stroke-linecap="round"/>
+  </g>
+  <g transform="translate(1430 726) rotate(14)">
+    <ellipse cx="0" cy="0" rx="19" ry="13" fill="#351F14" stroke="#1A0E08" stroke-width="2"/>
+    <path d="M-13 0 C-3 4, 3 -4, 13 0" stroke="#150B06" stroke-width="2" stroke-linecap="round"/>
+  </g>
+  <g transform="translate(1035 762) rotate(-42)">
+    <ellipse cx="0" cy="0" rx="18" ry="12" fill="#593725" stroke="#1E110A" stroke-width="2"/>
+    <path d="M-12 0 C-3 -4, 3 4, 12 0" stroke="#1A0E08" stroke-width="2" stroke-linecap="round"/>
+  </g>
+</svg>

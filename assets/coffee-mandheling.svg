@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 540" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="680" y2="540" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F3ECE3"/>
+      <stop offset="100%" stop-color="#E2D4C4"/>
+    </linearGradient>
+    <linearGradient id="bag" x1="210" y1="75" x2="470" y2="465" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#2C1E16"/>
+      <stop offset="100%" stop-color="#170F0A"/>
+    </linearGradient>
+  </defs>
+  <rect width="680" height="540" fill="url(#bg)"/>
+  <path d="M160 540 V260 C160 160, 240 80, 340 80 C440 80, 520 160, 520 260 V540 Z" fill="#FFFFFF" fill-opacity="0.38"/>
+  <ellipse cx="340" cy="468" rx="145" ry="22" fill="#2C1E16" fill-opacity="0.18"/>
+  <path d="M224 92 H456 L472 135 L462 436 C461 452, 448 464, 432 464 H248 C232 464, 219 452, 218 436 L208 135 Z" fill="url(#bag)"/>
+  <rect x="218" y="92" width="244" height="24" rx="4" fill="#FFFFFF" fill-opacity="0.1"/>
+  <line x1="214" y1="126" x2="466" y2="126" stroke="#FFFFFF" stroke-opacity="0.18" stroke-width="2"/>
+  <circle cx="340" cy="156" r="10" fill="#FFFFFF" fill-opacity="0.18" stroke="#FFFFFF" stroke-opacity="0.4" stroke-width="1.5"/>
+  <circle cx="340" cy="156" r="3" fill="#FFFFFF" fill-opacity="0.55"/>
+  <rect x="242" y="186" width="196" height="222" rx="12" fill="#F8F5F0"/>
+  <rect x="242" y="186" width="196" height="10" rx="5" fill="#C86D51"/>
+  <text x="340" y="224" text-anchor="middle" font-family="Plus Jakarta Sans, Arial, sans-serif" font-size="11" font-weight="700" letter-spacing="2" fill="#C86D51">RUANG SEDUH</text>
+  <line x1="274" y1="240" x2="406" y2="240" stroke="#E4DACD" stroke-width="1.5"/>
+  <text x="340" y="278" text-anchor="middle" font-family="Georgia, serif" font-size="25" font-weight="700" fill="#2C1E16">Mandheling</text>
+  <text x="340" y="304" text-anchor="middle" font-family="Plus Jakarta Sans, Arial, sans-serif" font-size="11" font-weight="600" letter-spacing="1.5" fill="#6C5A4E">SUMATERA UTARA</text>
+  <rect x="282" y="330" width="116" height="28" rx="14" fill="#C86D51" fill-opacity="0.12"/>
+  <text x="340" y="348" text-anchor="middle" font-family="Plus Jakarta Sans, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#C86D51">SPECIALTY GRADE</text>
+  <text x="340" y="388" text-anchor="middle" font-family="Plus Jakarta Sans, Arial, sans-serif" font-size="10" fill="#6C5A4E">100% ARABIKA NUSANTARA</text>
+  <g transform="translate(152 458) rotate(-20)">
+    <ellipse cx="0" cy="0" rx="19" ry="13" fill="#3B2316"/>
+    <path d="M-13 0 C-4 -4, 4 4, 13 0" stroke="#1E110A" stroke-width="2.2" stroke-linecap="round"/>
+  </g>
+  <g transform="translate(192 480) rotate(18)">
+    <ellipse cx="0" cy="0" rx="17" ry="12" fill="#4E2F1E"/>
+    <path d="M-12 0 C-3 4, 3 -4, 12 0" stroke="#1E110A" stroke-width="2" stroke-linecap="round"/>
+  </g>
+  <g transform="translate(128 486) rotate(35)">
+    <ellipse cx="0" cy="0" rx="16" ry="11" fill="#2C1E16"/>
+    <path d="M-11 0 C-3 -3, 3 3, 11 0" stroke="#140C07" stroke-width="2" stroke-linecap="round"/>
+  </g>
+  <ellipse cx="535" cy="465" rx="36" ry="22" transform="rotate(-18 535 465)" fill="#543222"/>
+  <path d="M504 475 C524 462, 546 454, 566 456" stroke="#8A573B" stroke-width="2.5" stroke-linecap="round"/>
+  <circle cx="495" cy="495" r="7" fill="#3B2316"/>
+  <circle cx="514" cy="502" r="6" fill="#2C1E16"/>
+</svg>
